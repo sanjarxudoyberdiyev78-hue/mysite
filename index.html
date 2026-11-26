@@ -4,198 +4,122 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sanjar Xudoyberdiyev — O'qituvchi metodolog</title>
-  <style>
-    /* ===== Ranglar va umumiy sozlamalar ===== */
-    :root {
-      --fon: #f6ede0;        /* iliq qog'oz rangi */
-      --karta: #fffcf7;      /* krem rangli karta */
-      --matn: #2e2620;
-      --xira: #6f6258;
-      --asosiy: #8a4b2d;     /* iliq jigarrang — ta'lim uslubi */
-      --chiziq: #eadccb;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: Georgia, "Times New Roman", serif;
-      background: var(--fon);
-      color: var(--matn);
-      line-height: 1.6;
-      padding: 48px 20px;
-    }
-
-    .sahifa {
-      max-width: 640px;
-      margin: 0 auto;
-      background: var(--karta);
-      border: 1px solid var(--chiziq);
-      border-radius: 8px;
-      padding: 48px 40px;
-    }
-
-    /* ===== Sarlavha qismi ===== */
-    .bosh { text-align: center; }
-
-    .harflar {
-      width: 88px;
-      height: 88px;
-      margin: 0 auto 20px;
-      border-radius: 50%;
-      background: var(--asosiy);
-      color: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 32px;
-      letter-spacing: 1px;
-    }
-
-    h1 { font-size: 40px; font-weight: normal; line-height: 1.2; }
-
-    .lavozim {
-      margin-top: 6px;
-      font-family: Arial, sans-serif;
-      font-size: 13px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--asosiy);
-    }
-
-    .haqida {
-      margin: 24px auto 0;
-      max-width: 480px;
-      color: var(--xira);
-      font-size: 17px;
-    }
-
-    /* ===== Bo'limlar ===== */
-    hr {
-      border: none;
-      border-top: 1px solid var(--chiziq);
-      margin: 40px 0;
-    }
-
-    h2 {
-      font-family: Arial, sans-serif;
-      font-size: 13px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--xira);
-      font-weight: normal;
-      margin-bottom: 20px;
-      text-align: center;
-    }
-
-    .xizmatlar { list-style: none; }
-
-    .xizmatlar li {
-      display: flex;
-      gap: 16px;
-      align-items: baseline;
-      padding: 14px 0;
-      border-bottom: 1px solid var(--chiziq);
-      font-size: 18px;
-    }
-
-    .xizmatlar li:last-child { border-bottom: none; }
-
-    .raqam {
-      font-family: Arial, sans-serif;
-      font-size: 13px;
-      color: var(--asosiy);
-      min-width: 24px;
-    }
-
-    /* ===== Aloqa tugmalari ===== */
-    .tugmalar {
-      display: flex;
-      gap: 12px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .tugma {
-      font-family: Arial, sans-serif;
-      font-size: 15px;
-      text-decoration: none;
-      padding: 12px 24px;
-      border-radius: 6px;
-      border: 1px solid var(--asosiy);
-      transition: background 0.2s, color 0.2s;
-    }
-
-    .tugma.toliq { background: var(--asosiy); color: #fff; }
-    .tugma.toliq:hover { background: #6e3a21; }
-
-    .tugma.bosh-tugma { color: var(--asosiy); background: transparent; }
-    .tugma.bosh-tugma:hover { background: var(--asosiy); color: #fff; }
-
-    .savol {
-      margin-top: 20px;
-      text-align: center;
-      color: var(--xira);
-      font-style: italic;
-    }
-
-    footer {
-      text-align: center;
-      margin-top: 24px;
-      font-family: Arial, sans-serif;
-      font-size: 12px;
-      color: var(--xira);
-    }
-
-    /* ===== Telefon ekrani uchun ===== */
-    @media (max-width: 520px) {
-      .sahifa { padding: 36px 22px; }
-      h1 { font-size: 32px; }
-      .tugma { width: 100%; text-align: center; }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <main class="sahifa">
+  <!-- Yuqori menyu -->
+  <header class="menyu">
+    <div class="ichki">
+      <a class="logo" href="#">Sanjar Xudoyberdiyev</a>
+      <div class="menyu-ong">
+        <nav>
+          <a href="#xizmatlar">Xizmatlar</a>
+          <a href="#loyihalar">Loyihalar</a>
+          <a href="#aloqa">Aloqa</a>
+        </nav>
+        <!-- Kunduzgi / tungi rejimni almashtiruvchi tugma -->
+        <button class="mavzu-tugma" id="mavzu-tugma" aria-label="Rejimni almashtirish">🌙</button>
+      </div>
+    </div>
+  </header>
 
-    <!-- 1. Kim ekanligim -->
-    <section class="bosh">
-      <div class="harflar">SX</div>
-      <h1>Sanjar Xudoyberdiyev</h1>
-      <p class="lavozim">O'qituvchi metodolog</p>
-      <p class="haqida">
-        Men 2-bosqich magistrantman.
-        Shuningdek, maktabda o'quv ishlari bo'yicha direktor o'rinbosari bo'lib ishlayman.
-      </p>
-    </section>
+  <!-- 1. HERO: kim ekanligim -->
+  <section class="hero">
+    <div class="ichki hero-ichki">
+      <div class="hero-matn">
+        <p class="lavozim">O'qituvchi metodolog</p>
+        <h1>Sanjar Xudoyberdiyev</h1>
+        <p class="haqida">
+          Men 2-bosqich magistrantman.
+          Shuningdek, maktabda o'quv ishlari bo'yicha direktor o'rinbosari bo'lib ishlayman.
+        </p>
+        <div class="tugmalar">
+          <a class="tugma toliq" href="#aloqa">Bog'lanish</a>
+          <a class="tugma bosh-tugma" href="#loyihalar">Loyihalarim</a>
+        </div>
+      </div>
 
-    <hr>
+      <!-- Rasm: mysite papkasiga "rasm.jpg" nomli fayl qo'ying.
+           Rasm bo'lmasa, o'rnida "SX" harflari ko'rinadi. -->
+      <div class="rasm-joy">
+        <span>SX</span>
+        <img src="rasm.jpg" alt="Sanjar Xudoyberdiyev" onerror="this.remove()">
+      </div>
+    </div>
+  </section>
 
-    <!-- 2. Xizmatlar -->
-    <section>
+  <!-- 2. XIZMATLAR: har biri alohida karta -->
+  <section class="bolim" id="xizmatlar">
+    <div class="ichki">
       <h2>Xizmatlar</h2>
-      <ul class="xizmatlar">
-        <li><span class="raqam">01</span> Ta'lim dasturlarini tuzish</li>
-        <li><span class="raqam">02</span> Kitoblar yozish</li>
-        <li><span class="raqam">03</span> O'qituvchilar uchun treninglar o'tkazish</li>
-      </ul>
-    </section>
+      <div class="kartalar">
 
-    <hr>
+        <article class="karta">
+          <span class="raqam">01</span>
+          <h3>Ta'lim dasturlarini tuzish</h3>
+          <p>Fanlar va sinflar uchun maqsadi aniq, bosqichma-bosqich o'quv dasturlarini ishlab chiqaman.</p>
+        </article>
 
-    <!-- 3. Aloqa -->
-    <section>
+        <article class="karta">
+          <span class="raqam">02</span>
+          <h3>Kitoblar yozish</h3>
+          <p>O'qituvchi va o'quvchilar uchun metodik qo'llanmalar va o'quv kitoblari yozaman.</p>
+        </article>
+
+        <article class="karta">
+          <span class="raqam">03</span>
+          <h3>O'qituvchilar uchun treninglar</h3>
+          <p>Zamonaviy dars usullari bo'yicha amaliy treninglar o'tkazaman.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. LOYIHALARIM: o'z loyihalaringiz bilan almashtiring -->
+  <section class="bolim oq" id="loyihalar">
+    <div class="ichki">
+      <h2>Loyihalarim</h2>
+      <div class="kartalar">
+
+        <article class="karta loyiha">
+          <span class="teg">Yil</span>
+          <h3>1-loyiha nomi</h3>
+          <p>Bu yerga loyiha haqida 1–2 jumla yozing.</p>
+        </article>
+
+        <article class="karta loyiha">
+          <span class="teg">Yil</span>
+          <h3>2-loyiha nomi</h3>
+          <p>Bu yerga loyiha haqida 1–2 jumla yozing.</p>
+        </article>
+
+        <article class="karta loyiha">
+          <span class="teg">Yil</span>
+          <h3>3-loyiha nomi</h3>
+          <p>Bu yerga loyiha haqida 1–2 jumla yozing.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ALOQA -->
+  <section class="bolim" id="aloqa">
+    <div class="ichki markaz">
       <h2>Aloqa</h2>
       <div class="tugmalar">
         <a class="tugma toliq" href="tel:+998970455514">📞 +998 97 045 55 14</a>
         <a class="tugma bosh-tugma" href="https://t.me/S070901" target="_blank">✈️ Telegram: @S070901</a>
       </div>
       <p class="savol">Savolingiz bormi? Yozing, javob beraman.</p>
-    </section>
+    </div>
+  </section>
 
-  </main>
+  <footer>© <span id="yil">2026</span> Sanjar Xudoyberdiyev</footer>
 
-  <footer>© 2026 Sanjar Xudoyberdiyev</footer>
+  <script src="script.js"></script>
 
 </body>
 </html>

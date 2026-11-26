@@ -1,0 +1,269 @@
+/* ===== Ranglar va umumiy sozlamalar ===== */
+:root {
+  --fon: #eaf3fb;        /* juda ochiq ko'k fon */
+  --karta: #ffffff;
+  --matn: #1f2d3a;
+  --xira: #5a6b7c;
+  --asosiy: #3a8fd6;     /* ochiq ko'k — ta'lim uslubi */
+  --chiziq: #d6e5f3;
+  --asosiy-toq: #2a74b3; /* tugma ustiga kelganda */
+}
+
+/* ===== Tungi rejim ranglari =====
+   <html> ga data-mavzu="tungi" qo'shilganda shu ranglar ishlaydi */
+[data-mavzu="tungi"] {
+  --fon: #0f1b27;
+  --karta: #162636;
+  --matn: #e6eef6;
+  --xira: #9fb1c3;
+  --asosiy: #5aa7e8;
+  --chiziq: #24374a;
+  --asosiy-toq: #3a8fd6;
+}
+
+body { transition: background 0.3s, color 0.3s; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }   /* menyu bosilganda silliq aylanadi */
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--fon);
+  color: var(--matn);
+  line-height: 1.6;
+}
+
+/* Hamma bo'limlar uchun bir xil kenglik */
+.ichki {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.markaz { text-align: center; }
+
+/* ===== Yuqori menyu ===== */
+.menyu {
+  background: var(--karta);
+  border-bottom: 1px solid var(--chiziq);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.menyu .ichki {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.logo {
+  text-decoration: none;
+  color: var(--matn);
+  font-size: 18px;
+}
+
+nav a {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: var(--xira);
+  text-decoration: none;
+  margin-left: 24px;
+}
+
+nav a:hover { color: var(--asosiy); }
+
+.menyu-ong { display: flex; align-items: center; gap: 24px; }
+
+/* Kunduzgi / tungi rejim tugmasi */
+.mavzu-tugma {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--chiziq);
+  background: var(--fon);
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.mavzu-tugma:hover { border-color: var(--asosiy); }
+
+/* ===== Hero ===== */
+.hero {
+  background: var(--karta);
+  padding: 80px 0;
+}
+
+.hero-ichki {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+}
+
+.hero-matn { flex: 1; }
+
+.lavozim {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--asosiy);
+}
+
+h1 {
+  font-size: 52px;
+  font-weight: normal;
+  line-height: 1.15;
+  margin: 12px 0 20px;
+}
+
+.haqida {
+  max-width: 480px;
+  color: var(--xira);
+  font-size: 18px;
+  margin-bottom: 32px;
+}
+
+/* Rasm joyi: rasm bo'lmasa "SX" ko'rinadi */
+.rasm-joy {
+  position: relative;
+  width: 300px;
+  height: 360px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: var(--asosiy);
+  color: #fff;
+  font-size: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.rasm-joy img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* rasm cho'zilmasdan joyni to'ldiradi */
+}
+
+/* ===== Bo'limlar ===== */
+.bolim { padding: 72px 0; }
+.bolim.oq { background: var(--karta); }
+
+h2 {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--xira);
+  font-weight: normal;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+/* ===== Kartalar (xizmatlar va loyihalar) ===== */
+.kartalar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.karta {
+  background: var(--karta);
+  border: 1px solid var(--chiziq);
+  border-radius: 10px;
+  padding: 32px 28px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.karta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(58, 143, 214, 0.12);
+}
+
+.karta h3 {
+  font-size: 20px;
+  font-weight: normal;
+  margin: 12px 0 10px;
+}
+
+.karta p { color: var(--xira); font-size: 16px; }
+
+.raqam {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: var(--asosiy);
+}
+
+/* Loyiha kartalari ochiq ko'k fonda turadi */
+.loyiha { background: var(--fon); border-color: transparent; }
+
+.teg {
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: var(--asosiy);
+  background: var(--karta);
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+/* ===== Tugmalar ===== */
+.tugmalar {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.markaz .tugmalar { justify-content: center; }
+
+.tugma {
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  border: 1px solid var(--asosiy);
+  transition: background 0.2s, color 0.2s;
+}
+
+.tugma.toliq { background: var(--asosiy); color: #fff; }
+.tugma.toliq:hover { background: var(--asosiy-toq); }
+
+.tugma.bosh-tugma { color: var(--asosiy); background: transparent; }
+.tugma.bosh-tugma:hover { background: var(--asosiy); color: #fff; }
+
+.savol {
+  margin-top: 20px;
+  color: var(--xira);
+  font-style: italic;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+  border-top: 1px solid var(--chiziq);
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: var(--xira);
+}
+
+/* ===== Planshet va telefon ekrani uchun ===== */
+@media (max-width: 800px) {
+  .hero { padding: 48px 0; }
+  .hero-ichki { flex-direction: column-reverse; text-align: center; gap: 32px; }
+  .hero .tugmalar { justify-content: center; }
+  .haqida { margin-left: auto; margin-right: auto; }
+  .rasm-joy { width: 220px; height: 260px; }
+  .kartalar { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 520px) {
+  h1 { font-size: 36px; }
+  nav { display: none; }   /* kichik ekranda menyu yashiriladi */
+  .tugma { width: 100%; text-align: center; }
+}

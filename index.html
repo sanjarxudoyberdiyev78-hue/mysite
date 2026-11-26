@@ -7,12 +7,12 @@
   <style>
     /* ===== Ranglar va umumiy sozlamalar ===== */
     :root {
-      --fon: #f7f5f0;        /* yumshoq qog'oz rangi */
-      --karta: #ffffff;
-      --matn: #1f2933;
-      --xira: #5f6b76;
-      --asosiy: #1e3a5f;     /* to'q ko'k — ta'lim uslubi */
-      --chiziq: #e4e1d8;
+      --fon: #f6ede0;        /* iliq qog'oz rangi */
+      --karta: #fffcf7;      /* krem rangli karta */
+      --matn: #2e2620;
+      --xira: #6f6258;
+      --asosiy: #8a4b2d;     /* iliq jigarrang — ta'lim uslubi */
+      --chiziq: #eadccb;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -51,7 +51,7 @@
       letter-spacing: 1px;
     }
 
-    h1 { font-size: 30px; font-weight: normal; }
+    h1 { font-size: 40px; font-weight: normal; line-height: 1.2; }
 
     .lavozim {
       margin-top: 6px;
@@ -126,10 +126,17 @@
     }
 
     .tugma.toliq { background: var(--asosiy); color: #fff; }
-    .tugma.toliq:hover { background: #142a46; }
+    .tugma.toliq:hover { background: #6e3a21; }
 
     .tugma.bosh-tugma { color: var(--asosiy); background: transparent; }
     .tugma.bosh-tugma:hover { background: var(--asosiy); color: #fff; }
+
+    .savol {
+      margin-top: 20px;
+      text-align: center;
+      color: var(--xira);
+      font-style: italic;
+    }
 
     footer {
       text-align: center;
@@ -142,7 +149,7 @@
     /* ===== Telefon ekrani uchun ===== */
     @media (max-width: 520px) {
       .sahifa { padding: 36px 22px; }
-      h1 { font-size: 25px; }
+      h1 { font-size: 32px; }
       .tugma { width: 100%; text-align: center; }
     }
   </style>
@@ -183,6 +190,7 @@
         <a class="tugma toliq" href="tel:+998970455514">📞 +998 97 045 55 14</a>
         <a class="tugma bosh-tugma" href="https://t.me/S070901" target="_blank">✈️ Telegram: @S070901</a>
       </div>
+      <p class="savol">Savolingiz bormi? Yozing, javob beraman.</p>
     </section>
 
   </main>

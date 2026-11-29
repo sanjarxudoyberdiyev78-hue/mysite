@@ -1,24 +1,27 @@
 /* ===== Ranglar va umumiy sozlamalar ===== */
 :root {
-  --fon: #eaf3fb;        /* juda ochiq ko'k fon */
-  --karta: #ffffff;
-  --matn: #1f2d3a;
-  --xira: #5a6b7c;
-  --asosiy: #3a8fd6;     /* ochiq ko'k — ta'lim uslubi */
-  --chiziq: #d6e5f3;
-  --asosiy-toq: #2a74b3; /* tugma ustiga kelganda */
+  --fon: #f7efe7;        /* iliq krem fon */
+  --karta: #fffaf5;
+  --matn: #2b1a14;
+  --xira: #7a6459;
+  --asosiy: #8a3a12;     /* jigarrang — tugmalar va urg'u */
+  --chiziq: #ecdccd;
+  --asosiy-toq: #6e2c0c; /* tugma ustiga kelganda */
+  --hero-fon: #2a1613;   /* hero uchun to'q jigarrang */
+  --oltin: #f5a623;      /* yulduzchalar */
 }
 
 /* ===== Tungi rejim ranglari =====
    <html> ga data-mavzu="tungi" qo'shilganda shu ranglar ishlaydi */
 [data-mavzu="tungi"] {
-  --fon: #0f1b27;
-  --karta: #162636;
-  --matn: #e6eef6;
-  --xira: #9fb1c3;
-  --asosiy: #5aa7e8;
-  --chiziq: #24374a;
-  --asosiy-toq: #3a8fd6;
+  --fon: #1a0f0c;
+  --karta: #24150f;
+  --matn: #f3e6dc;
+  --xira: #b39a8c;
+  --asosiy: #c8622a;
+  --chiziq: #3a241b;
+  --asosiy-toq: #a64f1f;
+  --hero-fon: #140a08;
 }
 
 body { transition: background 0.3s, color 0.3s; }
@@ -50,32 +53,70 @@ body {
   position: sticky;
   top: 0;
   z-index: 10;
+  font-family: "Work Sans", Arial, sans-serif;
 }
 
 .menyu .ichki {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 64px;
+  height: 68px;
 }
 
 .logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   text-decoration: none;
-  color: var(--matn);
+  color: var(--asosiy);
   font-size: 18px;
+  font-weight: 600;
+}
+
+.yulduzcha { color: var(--oltin); font-size: 14px; }
+
+/* Logo yonidagi kichik "Metodolog" yorlig'i */
+.logo-teg {
+  font-size: 12px;
+  font-weight: 400;
+  border: 1px solid var(--asosiy);
+  border-radius: 20px;
+  padding: 2px 10px;
 }
 
 nav a {
-  font-family: Arial, sans-serif;
   font-size: 14px;
-  color: var(--xira);
+  color: var(--matn);
   text-decoration: none;
-  margin-left: 24px;
+  margin-left: 28px;
 }
 
 nav a:hover { color: var(--asosiy); }
 
-.menyu-ong { display: flex; align-items: center; gap: 24px; }
+/* "Yangi" sariq belgisi */
+.yangi {
+  background: var(--oltin);
+  color: #3a1d00;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 20px;
+  margin-left: 4px;
+}
+
+.menyu-ong { display: flex; align-items: center; gap: 20px; }
+
+/* O'ngdagi "Aloqa" tugmasi */
+.menyu-tugma {
+  background: var(--asosiy);
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 10px 22px;
+  border-radius: 30px;
+  transition: background 0.2s;
+}
+
+.menyu-tugma:hover { background: var(--asosiy-toq); }
 
 /* Kunduzgi / tungi rejim tugmasi */
 .mavzu-tugma {
@@ -90,10 +131,12 @@ nav a:hover { color: var(--asosiy); }
 
 .mavzu-tugma:hover { border-color: var(--asosiy); }
 
-/* ===== Hero ===== */
+/* ===== Hero: har doim to'q jigarrang ===== */
 .hero {
-  background: var(--karta);
-  padding: 80px 0;
+  background: var(--hero-fon);
+  color: #f6ebe2;
+  padding: 72px 0;
+  font-family: "Work Sans", Arial, sans-serif;
 }
 
 .hero-ichki {
@@ -104,42 +147,90 @@ nav a:hover { color: var(--asosiy); }
 
 .hero-matn { flex: 1; }
 
-.lavozim {
-  font-family: Arial, sans-serif;
+/* Yulduzchalar qatori */
+.reyting {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-size: 13px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--asosiy);
+  color: #d9c6b8;
 }
 
+.yulduzlar { color: var(--oltin); font-size: 17px; letter-spacing: 2px; }
+
 h1 {
-  font-size: 52px;
-  font-weight: normal;
-  line-height: 1.15;
-  margin: 12px 0 20px;
+  font-size: 56px;
+  font-weight: 300;      /* ingichka, rasmdagidek */
+  line-height: 1.12;
+  letter-spacing: 0.5px;
+  margin: 18px 0 22px;
 }
 
 .haqida {
-  max-width: 480px;
-  color: var(--xira);
-  font-size: 18px;
+  max-width: 520px;
+  color: #e3d3c7;
+  font-size: 17px;
   margin-bottom: 32px;
 }
 
-/* Rasm joyi: rasm bo'lmasa "SX" ko'rinadi */
+/* Asosiy tugma: ichida oq doira va strelka */
+.hero-tugma {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  background: #8a3a12;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 10px 12px 10px 24px;
+  border-radius: 40px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.hero-tugma:hover { background: #a3461a; transform: translateY(-2px); }
+
+.strelka {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #fff5ec;
+  color: #2a1613;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+/* Pastki xira qator */
+.yonalishlar { margin-top: 44px; }
+
+.yonalishlar p { font-size: 14px; color: #d9c6b8; margin-bottom: 14px; }
+
+.yonalish-qator {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  font-size: 19px;
+  font-weight: 500;
+  color: rgba(246, 235, 226, 0.35);   /* xira, logolar kabi */
+}
+
+/* Rasm joyi: yumaloq burchakli, iliq gradiyent fonda */
 .rasm-joy {
   position: relative;
-  width: 300px;
-  height: 360px;
+  width: 340px;
+  height: 420px;
   flex-shrink: 0;
-  border-radius: 12px;
-  background: var(--asosiy);
+  border-radius: 28px;
+  background: linear-gradient(180deg, #e9b9a0, #b0643c);
   color: #fff;
   font-size: 64px;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
 }
 
 .rasm-joy img {
@@ -182,7 +273,7 @@ h2 {
 
 .karta:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(58, 143, 214, 0.12);
+  box-shadow: 0 8px 24px rgba(138, 58, 18, 0.12);
 }
 
 .karta h3 {
@@ -256,14 +347,15 @@ footer {
 @media (max-width: 800px) {
   .hero { padding: 48px 0; }
   .hero-ichki { flex-direction: column-reverse; text-align: center; gap: 32px; }
-  .hero .tugmalar { justify-content: center; }
+  .reyting, .yonalish-qator { justify-content: center; }
   .haqida { margin-left: auto; margin-right: auto; }
-  .rasm-joy { width: 220px; height: 260px; }
+  .rasm-joy { width: 240px; height: 300px; }
   .kartalar { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 520px) {
   h1 { font-size: 36px; }
+  .logo-teg, .mavzu-tugma { display: none; }
   nav { display: none; }   /* kichik ekranda menyu yashiriladi */
   .tugma { width: 100%; text-align: center; }
 }

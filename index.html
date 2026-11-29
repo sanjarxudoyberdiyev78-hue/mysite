@@ -4,44 +4,69 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sanjar Xudoyberdiyev — O'qituvchi metodolog</title>
+  <!-- Work Sans shrifti (rasmdagi sarlavha shriftiga o'xshash) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Yuqori menyu -->
+  <!-- Yuqori menyu: och krem rangli tasma -->
   <header class="menyu">
     <div class="ichki">
-      <a class="logo" href="#">Sanjar Xudoyberdiyev</a>
+      <a class="logo" href="#">
+        Sanjar Xudoyberdiyev <span class="yulduzcha">✦</span>
+        <span class="logo-teg">Metodolog</span>
+      </a>
       <div class="menyu-ong">
         <nav>
+          <a href="#">Bosh sahifa</a>
           <a href="#xizmatlar">Xizmatlar</a>
-          <a href="#loyihalar">Loyihalar</a>
-          <a href="#aloqa">Aloqa</a>
+          <a href="#loyihalar">Loyihalar <span class="yangi">Yangi</span></a>
         </nav>
         <!-- Kunduzgi / tungi rejimni almashtiruvchi tugma -->
         <button class="mavzu-tugma" id="mavzu-tugma" aria-label="Rejimni almashtirish">🌙</button>
+        <a class="menyu-tugma" href="#aloqa">Aloqa</a>
       </div>
     </div>
   </header>
 
-  <!-- 1. HERO: kim ekanligim -->
+  <!-- 1. HERO: to'q jigarrang fon, chapda matn, o'ngda rasm -->
   <section class="hero">
     <div class="ichki hero-ichki">
       <div class="hero-matn">
-        <p class="lavozim">O'qituvchi metodolog</p>
-        <h1>Sanjar Xudoyberdiyev</h1>
-        <p class="haqida">
-          Men 2-bosqich magistrantman.
-          Shuningdek, maktabda o'quv ishlari bo'yicha direktor o'rinbosari bo'lib ishlayman.
+        <!-- Yulduzchalar qatori: matnni o'zingizga moslab o'zgartiring -->
+        <p class="reyting">
+          <span class="yulduzlar">★★★★★</span>
+          O'qituvchilar va maktablar ishonchi
         </p>
-        <div class="tugmalar">
-          <a class="tugma toliq" href="#aloqa">Bog'lanish</a>
-          <a class="tugma bosh-tugma" href="#loyihalar">Loyihalarim</a>
+
+        <h1>Ta'limning har bir bosqichi uchun metodika.</h1>
+
+        <p class="haqida">
+          Men 2-bosqich magistrant va maktabda o'quv ishlari bo'yicha direktor o'rinbosariman.
+          O'quv dasturlari, kitoblar va treninglar orqali o'qituvchilarga yordam beraman.
+        </p>
+
+        <!-- Asosiy tugma: ichida dumaloq strelka -->
+        <a class="hero-tugma" href="#aloqa">
+          Bog'lanish
+          <span class="strelka">→</span>
+        </a>
+
+        <!-- Pastki qator: faoliyat yo'nalishlari (rasmdagi "Featured on" o'rniga) -->
+        <div class="yonalishlar">
+          <p>Faoliyat yo'nalishlari</p>
+          <div class="yonalish-qator">
+            <span>◎ Dasturlar</span>
+            <span>▤ Kitoblar</span>
+            <span>✺ Treninglar</span>
+            <span>◈ Metodika</span>
+          </div>
         </div>
       </div>
 
-      <!-- Rasm: mysite papkasiga "rasm.jpg" nomli fayl qo'ying.
-           Rasm bo'lmasa, o'rnida "SX" harflari ko'rinadi. -->
+      <!-- Rasm: "rasm.jpg". Rasm bo'lmasa, o'rnida "SX" ko'rinadi. -->
       <div class="rasm-joy">
         <span>SX</span>
         <img src="rasm.jpg" alt="Sanjar Xudoyberdiyev" onerror="this.remove()">
